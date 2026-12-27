@@ -62,3 +62,4 @@ Run a backup of the working drivers before you change anything, every single tim
 Driver Talent For Network Card is a product of its respective developer. Windows is a trademark of Microsoft Corporation. Driver availability and device support depend on the hardware vendor and the version of the tool in use.
 
 <!-- m:bd3a52fe63 -->
+
